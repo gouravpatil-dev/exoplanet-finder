@@ -1,6 +1,5 @@
 # Data is downloaded from Kaggle, not stored here
 /data
-/data/
 __pycache__/
 .ipynb_checkpoints/
 .venv/
