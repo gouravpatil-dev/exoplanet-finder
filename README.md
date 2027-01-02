@@ -15,14 +15,20 @@ When a planet passes in front of its star, the star looks slightly dimmer for a 
 
 - Planets are so rare that always answering "no planet" is 99.3% accurate and finds nothing. This project reports **planets found** and **false alarms** instead.
 - Looking for deep dips alone finds 19 of the 37 training planets, with 1,714 false alarms. Dips that *repeat on a schedule* look like the better clue.
+- Cleaning the curves cuts those false alarms to 427 with the same 19 planets found. Most of the gain comes from ignoring moments when the telescope glitched and many stars jumped at once.
 - The test set stays closed until the final model is chosen.
 
-Details: [notebooks/01_explore_data.ipynb](notebooks/01_explore_data.ipynb)
+![One star before and after cleaning: the planet's regular dips stand out afterwards](figures/cleaned_star.png)
+
+## Notebooks
+
+1. [Explore the data](notebooks/01_explore_data.ipynb)
+2. [Smooth out slow wobbles and spikes](notebooks/02_clean_curves.ipynb)
 
 ## Roadmap
 
 - [x] Day 1: explore the data
-- [ ] Day 2: smooth out slow wobbles and spikes
+- [x] Day 2: smooth out slow wobbles and spikes
 - [ ] Day 3: search each star for repeating dips
 - [ ] Day 4: train a simple first model
 - [ ] Day 5: study the planets it misses and its false alarms
@@ -46,5 +52,5 @@ Download the [Kepler labelled time series data](https://www.kaggle.com/datasets/
 
 ```bash
 cd notebooks
-jupyter notebook 01_explore_data.ipynb
+jupyter notebook
 ```
